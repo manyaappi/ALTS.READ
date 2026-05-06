@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Program for Squares and Cubes</title>
+
+    <style>
+        table {
+            border-collapse: collapse;
+            margin: auto;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 8px 15px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+
+<script>
+    var square = 0, cube = 0;
+
+    var mytable = "<table>";
+    mytable += "<tr><th>Number</th><th>Square</th><th>Cube</th></tr>";
+
+    for (var i = 0; i <= 15; i++) {
+        square = i * i;
+        cube = i * i * i;
+
+        mytable += "<tr><td>" + i + "</td><td>" + square + "</td><td>" + cube + "</td></tr>";
+    }
+
+    mytable += "</table>";
+
+    document.write(mytable);
+</script>
+
+</body>
+</html>

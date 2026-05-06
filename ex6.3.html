@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Example</title>
+</head>
+<body>
+
+<script>
+    var colors = ["Red", "Green", "Blue"];
+
+    // Accessing array elements
+    document.write(colors[0]); // First element
+    document.write("<br>");
+    document.write(colors[1]); // Second element
+    document.write("<br>");
+    document.write(colors[2]); // Third element
+    document.write("<br>");
+
+    // Getting the length of an array
+    document.write(colors.length); // Outputs: 3
+    document.write("<br>");
+
+    // Iterating or looping over array elements
+    // Syntax for loop: Initialization, condition, increment
+    for (var i = 0; i < colors.length; i++) {
+        document.write(colors[i] + "<br>"); // Print array element
+    }
+
+    // for-of loop (ES6)
+    for (var color of colors) {
+        document.write(color + "<br>"); // Print array element
+    }
+//adding new elements to an array
+colors.push("yellow");
+document.write(colors);
+document.write("<br>");
+colors.unshift("white");
+document.write(colors);
+document.write("<br>")
+//"red","green","blue"
+//push
+//unshift
+//"white","red","green","blue","yellow"
+                                                      
+</script>
+
+</body>
+</html>
